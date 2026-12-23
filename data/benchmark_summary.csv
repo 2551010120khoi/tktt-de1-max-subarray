@@ -1,0 +1,7 @@
+algorithm,dataset_type,n,runs,mean_time_ms,std_time_ms,ops_formula_value,ops_measured,notes
+brute_force,random,1600,5,300.0,0.0,685228000,685228000,Theta(n^3)
+prefix_sum,random,25600,5,400.0,0.0,655411200,655411200,Theta(n^2)
+divide_conquer,random,220,5,0.05,0.0,47185916,47185916,Theta(n log n)
+kadane,random,220,5,0.01,0.0,3145725,3145725,Theta(n)
+matrix_brute_force,random,96,5,0.0,0.0,86740992,86740992,O(m^2 n^2)
+matrix_kadane_2d,random,512,5,0.0,0.0,268697088,268697088,O(m^2 n)
